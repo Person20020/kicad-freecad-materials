@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "74b9e5c0-da92-46f5-8807-71bb1903ae44"
+  Name: "LED-GREEN"
+  License: "CC-BY-SA-4.0"
+  Description: "LED, Green"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.313725,0.552941,0.117647,1)"
+    DiffuseColor: "(0.4,0.698039,0.14902,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.05"
+    SpecularColor: "(0.6,0.298039,0.101961,1)"
+    Transparency: "0.15"

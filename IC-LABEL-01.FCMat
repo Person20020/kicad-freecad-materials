@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "622950fb-dd35-4530-9212-e42231037ebe"
+  Name: "IC-LABEL-01"
+  License: "CC-BY-SA-4.0"
+  Description: "Text mark, yellowish"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.054902,0.054902,0.054902,1)"
+    DiffuseColor: "(0.694118,0.666667,0.6,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.01"
+    SpecularColor: "(0,0,0,1)"
+    Transparency: "0"

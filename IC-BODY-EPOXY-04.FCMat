@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "fdba8427-334b-4396-99ad-874df77255d7"
+  Name: "IC-BODY-EPOXY-04"
+  License: "CC-BY-SA-4.0"
+  Description: "Dark epoxy, rough surface"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.054902,0.0392157,0.0431373,1)"
+    DiffuseColor: "(0.14902,0.145098,0.145098,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.35"
+    SpecularColor: "(0.329412,0.313725,0.305882,1)"
+    Transparency: "0"

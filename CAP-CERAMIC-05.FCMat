@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "0e8a127d-0594-41ac-af48-29a1d8a4137d"
+  Name: "CAP-CERAMIC-05"
+  License: "CC-BY-SA-4.0"
+  Description: "ceramic, ferrite bead"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.0509804,0.0470588,0.0666667,1)"
+    DiffuseColor: "(0.27451,0.27451,0.27451,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.15"
+    SpecularColor: "(0.203922,0.188235,0.176471,1)"
+    Transparency: "0"

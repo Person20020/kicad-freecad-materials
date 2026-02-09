@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "4f3b4289-aa0d-4095-91a5-24f9744d59b7"
+  Name: "CAP-CERAMIC-06"
+  License: "CC-BY-SA-4.0"
+  Description: "Ceramic, light brown"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.172549,0.12549,0.0705882,1)"
+    DiffuseColor: "(0.380392,0.270588,0.215686,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.15"
+    SpecularColor: "(0.223529,0.223529,0.223529,1)"
+    Transparency: "0"

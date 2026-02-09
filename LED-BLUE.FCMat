@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "c0b408c0-183e-485c-8a07-35846c19c5f9"
+  Name: "LED-BLUE"
+  License: "CC-BY-SA-4.0"
+  Description: "LED, Blue"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.0823529,0.196078,0.552941,1)"
+    DiffuseColor: "(0.101961,0.25098,0.701961,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.125"
+    SpecularColor: "(0.501961,0.6,0.298039,1)"
+    Transparency: "0.15"

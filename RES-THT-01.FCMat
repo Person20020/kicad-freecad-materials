@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "31d1aa50-11a0-4313-9a7e-17d4123f2551"
+  Name: "RES-THT-01"
+  License: "CC-BY-SA-4.0"
+  Description: "Resistor, cylinder, beige"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.188235,0.0862745,0.109804,1)"
+    DiffuseColor: "(0.886275,0.713725,0.494118,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.4"
+    SpecularColor: "(0.0431373,0.121569,0.282353,1)"
+    Transparency: "0"

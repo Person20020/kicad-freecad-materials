@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "ea127b16-4720-4bb2-91b9-e673b1da9858"
+  Name: "RES-SMD-01"
+  License: "CC-BY-SA-4.0"
+  Description: "Resistor, SMD, Black, Fuse"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.0509804,0.054902,0.054902,1)"
+    DiffuseColor: "(0.0823529,0.0862745,0.0941176,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.3"
+    SpecularColor: "(0.0666667,0.0627451,0.0627451,1)"
+    Transparency: "0"

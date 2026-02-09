@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "446842aa-8c5f-4c8a-974a-a667b8084d7d"
+  Name: "PIN-02"
+  License: "CC-BY-SA-4.0"
+  Description: "gold, shiny"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.396078,0.266667,0.129412,1)"
+    DiffuseColor: "(0.862745,0.741176,0.498039,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.4"
+    SpecularColor: "(0.137255,0.145098,0.184314,1)"
+    Transparency: "0"

@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "32e25b1a-f8cc-4b04-8c21-11acd6d4448d"
+  Name: "LED-RED"
+  License: "CC-BY-SA-4.0"
+  Description: "LED, Red"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.552941,0.0784314,0.0392157,1)"
+    DiffuseColor: "(0.698039,0.101961,0.0509804,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.125"
+    SpecularColor: "(0.298039,0.4,0.14902,1)"
+    Transparency: "0.15"

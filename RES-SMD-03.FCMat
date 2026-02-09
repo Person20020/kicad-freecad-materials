@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "442e090d-f8c9-41c5-8ef7-33a18a1e4541"
+  Name: "RES-SMD-03"
+  License: "CC-BY-SA-4.0"
+  Description: "Resistor, SMD, Blue"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.0666667,0.12549,0.172549,1)"
+    DiffuseColor: "(0.192157,0.352941,0.490196,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.3"
+    SpecularColor: "(0.290196,0.25098,0.203922,1)"
+    Transparency: "0"

@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "4dbf59b3-d88e-4aa7-91be-325da7841007"
+  Name: "CAP-RADIAL-BLUE-02"
+  License: "CC-BY-SA-4.0"
+  Description: "Electrolytic, radial, blue, shiny"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.0470588,0.0313725,0.0901961,1)"
+    DiffuseColor: "(0.113725,0.109804,0.47451,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.8"
+    SpecularColor: "(0.372549,0.392157,0.317647,1)"
+    Transparency: "0"

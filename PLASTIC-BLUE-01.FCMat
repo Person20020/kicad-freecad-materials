@@ -1,0 +1,16 @@
+﻿---
+# File created by FreeCAD 1.0.2 Revision: 39319 (Git)
+General:
+  UUID: "3d3448a2-92a4-4f13-935f-b39528cef9c7"
+  Name: "PLASTIC-BLUE-01"
+  License: "CC-BY-SA-4.0"
+  Description: "Blue, plastic"
+AppearanceModels:
+  Basic Rendering:
+    UUID: "f006c7e4-35b7-43d5-bbf9-c5d572309e6e"
+    AmbientColor: "(0.137255,0.219608,0.321569,1)"
+    DiffuseColor: "(0.137255,0.403922,0.729412,1)"
+    EmissiveColor: "(0, 0, 0, 1)"
+    Shininess: "0.25"
+    SpecularColor: "(0.360784,0.380392,0.0235294,1)"
+    Transparency: "0"
